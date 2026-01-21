@@ -1,3 +1,6 @@
+
+# - [ ] Implement simple linear regression using gradient descent to estimate the slope and intercept. Use a learning rate of 0.01 and run for 1000 iteration
+
 import random
 
 def generate_data(m, c, num_points=100, noise_factor=2):
